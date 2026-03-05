@@ -1,0 +1,17 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js (se usar no futuro)
+node_modules/
+package-lock.json
+
+# Python (se usar no futuro)
+__pycache__/
+*.pyc
